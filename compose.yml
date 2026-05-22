@@ -1,0 +1,14 @@
+services:
+  linker-develop:
+    image: rust:1.95-slim-bullseye
+    container_name: linker-develop
+    volumes:
+      - .:/work
+      - cargo-cache:/root/.cargo
+    working_dir: /work
+    tty: true
+    entrypoint: /bin/bash
+
+volumes:
+  cargo-cache:
+    name: linker-develop-cargo-cache
