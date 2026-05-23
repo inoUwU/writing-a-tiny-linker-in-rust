@@ -1,6 +1,8 @@
 services:
   linker-develop:
-    image: rust:1.95-slim-bullseye
+    build:
+      context: .
+      dockerfile: Dockerfile
     container_name: linker-develop
     volumes:
       - .:/work
